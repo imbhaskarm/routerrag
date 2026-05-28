@@ -1,0 +1,17 @@
+langchain
+langgraph
+faiss-cpu
+chromadb
+langchain-openai
+ipywidgets
+jupyter_ui_poll
+langchain-huggingface
+torch==2.3.1
+torchvision==0.18.1
+torchaudio==2.3.1
+transformers==4.41.2
+sentence-transformers==3.0.1
+ipykernel
+langchain-community
+langchain_groq
+dotenv
